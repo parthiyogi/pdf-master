@@ -1,0 +1,12 @@
+:root{color-scheme:light dark;--bg:#F5F7FC;--card:#fff;--text:#121827}
+@media(prefers-color-scheme:dark){:root{--bg:#121827;--card:#1f2940;--text:#F5F7FC}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px system-ui,sans-serif}
+header{background:linear-gradient(135deg,#3155D9,#7952D6);color:#fff;padding:32px 20px;border-radius:0 0 28px 28px}
+h1,header p{margin:0}main{padding:20px;max-width:600px;margin:auto}
+button,.pick,input{font:inherit;border:0;border-radius:12px;padding:12px 16px;background:var(--card);color:var(--text)}
+button:disabled{opacity:.4}.pick{display:block;text-align:center;border:2px dashed #7952D6}
+input{display:block;width:100%;margin:6px 0 16px}
+.main{background:#3155D9;color:#fff;width:100%;margin-bottom:10px}
+.card{display:block;width:100%;text-align:left;padding:24px;margin-bottom:14px;border-radius:20px;color:#121827}
+.card span{display:block}.merge{background:#20BFE5}.images{background:#FF9B42}
+li{display:flex;gap:8px;align-items:center;margin:8px 0}li span{flex:1;overflow-wrap:anywhere}
